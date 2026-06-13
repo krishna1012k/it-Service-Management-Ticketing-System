@@ -1,38 +1,89 @@
-# Remoto
-Employee Onboarding Platform
+# Employee Service Request & Asset Management Portal
 
-## The problem
-Onboarding process include various manual processes which includes extending offer letters,
-sending account credentials and follow-up emails. As this is a repetitive process, by implementing
-onboarding automation company could easily process the on boarding process of its employees.
+## The Problem
 
-## Goals and objective
+Many organizations still manage employee onboarding, hardware/software requests, and asset allocation through emails, spreadsheets, and manual approvals. This often leads to delays, lack of transparency, and difficulty tracking requests and assigned assets.
 
-1. To provide a solution to automate the tasks such as sending offer letters, employee desk setup,
-sharing/explaining the policies and work ethics.
-2. To implement a systematic method to retrieve all the important employee documents and
-storing them with minimal or no human intervention and with minimum hard
-copies/paperwork involved.
-3. To lay out a software solution to automatically creating all the needed new employee accounts
-and sharing the credentials with them.
-4. To decrease turnaround time of the onboarding process.
+A centralized system is needed to automate request management, approval workflows, and asset allocation while providing real-time visibility to employees and administrators.
 
-![Architecture](https://user-images.githubusercontent.com/44832446/229033082-233f06f9-525b-4ec0-883a-3871c6ce69a2.png)
+---
 
-## Technologies used
-Reactjs, Redux, Nodejs, Python, Google vision API, AWS S3
+## Goals and Objectives
 
-![login](https://user-images.githubusercontent.com/44832446/229034519-14edb547-ab67-4eb1-a25b-c0d1a76637ed.png)
+1. To automate employee service requests such as hardware, software, and onboarding requirements.
+2. To provide a structured approval workflow for managers and IT administrators.
+3. To maintain a centralized database of employee requests and assigned assets.
+4. To enable real-time request status tracking and improve process transparency.
+5. To reduce manual effort, paperwork, and approval turnaround time.
 
-![employee-details](https://user-images.githubusercontent.com/44832446/229034532-69be44ad-8793-4172-9126-03fcbfe9f616.png)
+---
 
-![dashboard](https://user-images.githubusercontent.com/44832446/229034540-faa460e4-fe3a-4d1b-a822-3f4d473ab148.png)
+## Technologies Used
 
+* React.js
+* Node.js
+* Express.js
+* MongoDB
+* REST APIs
+* Git & GitHub
 
-## Description of the project
+---
 
-This is project created for submission as final year project for our college. We worked on requierement analysis, dscussed architecture, connected with people to know their onboarding experience and take feedback on our project features.
+## Key Features
 
-## Motivation bbehind this idea
-Onboarding a new employee involves a large amount of paperwork and processes that are repetitive and time consuming. Structured onboarding program helps organizations to have greater new employee productivity and also keeps track of each employee and their contribution.
-A memorable onboarding experience helps employees feel welcome and sets some sort of emotional tie to the company within the first months of job. To overcome this problem, this project will replace the manual onboarding system with robotic software which will reduce stress and workload of an employee, human resource team and the organization.
+### Employee Request Management
+
+* Submit hardware and software requests.
+* Track request status in real time.
+* View request history and updates.
+
+### Asset Management
+
+* Manage company assets such as laptops, monitors, and software licenses.
+* Track asset allocation and availability.
+* Maintain centralized asset records.
+
+### Approval Workflow
+
+* Multi-level approval process.
+* Manager and IT administrator approvals.
+* Request approval, rejection, and completion tracking.
+
+### Authentication & Authorization
+
+* Secure user authentication.
+* Role-based access control.
+* Employee, Manager, and Admin roles.
+
+### Dashboard & Reporting
+
+* Overview of requests and assets.
+* Pending, approved, rejected, and completed requests.
+* Improved transparency for employees and administrators.
+
+---
+
+## Project Workflow
+
+1. Employee submits a service or asset request.
+2. Request is sent to the manager for review.
+3. Approved requests are forwarded to the IT team.
+4. IT team allocates the requested asset or service.
+5. Employee can track the request status throughout the process.
+6. Request is marked as completed once fulfilled.
+
+---
+
+## Project Description
+
+This project was developed to simulate enterprise-level employee service management and asset allocation processes. It provides hands-on experience with full-stack development, RESTful API design, database management, authentication, and workflow automation.
+
+The application follows real-world business processes used in IT Service Management (ITSM) environments and demonstrates how organizations can streamline employee service requests through automation.
+
+---
+
+## Motivation Behind This Project
+
+Employee onboarding and asset management are essential business processes that often involve repetitive manual tasks and multiple approval stages. Managing these processes manually can result in delays, errors, and lack of visibility.
+
+The motivation behind this project was to build a centralized platform that simplifies employee requests, automates approval workflows, and improves operational efficiency. By digitizing these processes, organizations can provide a better employee experience while reducing administrative workload.
